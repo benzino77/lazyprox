@@ -16,9 +16,9 @@ See the included asciinema animation for a short demo of how the tool works.
 
 ## Installation
 
-You have to have Python 3.13 or higher installed on your system to run the tool. LazyProx is developed and tested on Linux, it is tested also on Windows WSL2, but it should work on any platform that supports Python.
+LazyProx requires Python 3.13 or higher. When installing with `uv`, `pipx`, or from source, make sure a compatible Python version is available. LazyProx is developed and tested on Linux, it is tested also on Windows WSL2, but it should work on any platform that supports Python.
 
-LazyProx is published on [PyPI](https://pypi.org/project/lazyprox/), so you can install it with any Python package manager. The instructions below use `uv` and `pipx`.
+LazyProx is published on [PyPI](https://pypi.org/project/lazyprox/), so you can install it with any Python package manager. The instructions below use `uv` and `pipx`. You can also install it with Homebrew using the [LazyProx tap](https://github.com/benzino77/homebrew-lazyprox).
 
 > [!NOTE]
 > LazyProx is using HTTP API of Proxmox, so you need to have access to it from the machine you want to run the tool on. 
@@ -41,6 +41,17 @@ to install run `pipx install lazyprox`
 to upgrade run `pipx upgrade lazyprox`
 
 to uninstall run `pipx uninstall lazyprox`
+
+### Using Homebrew
+
+to install run `brew install benzino77/lazyprox/lazyprox`
+
+to upgrade run `brew update && brew upgrade lazyprox`
+
+to uninstall run `brew uninstall lazyprox`
+
+> [!NOTE]
+> The first installation builds LazyProx from source and can take several minutes. See the [tap repository](https://github.com/benzino77/homebrew-lazyprox) for details.
 
 ### From source
 
